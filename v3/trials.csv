@@ -1,0 +1,95 @@
+trial_id,condition,image_A,image_B,visual_A,visual_B,graph_A,graph_B,visual_similarity_score,graph_similarity_score,screening_score,is_practice
+practice_01,practice_similar,CT_45_SOUTH_BRIDGE_Rd_A_04_facade.jpg,KG_03_Arab St_A_23_facade.jpg,13,13,,,1.0,,practice,True
+practice_02,practice_medium,LD_14_DESKER_Rd_B_31_facade.jpg,LD_18_DUNLOP_St_B_47_facade.jpg,16,27,,,0.9386,,practice,True
+practice_03,practice_dissimilar,LD_47_VEERASAMY_Rd_A_05_facade.jpg,CT_47_STANLEY_St_14_facade.jpg,1,29,,,0.608,,practice,True
+practice_04,practice_similar,LD_04_CAMPBELL_LANE_B_14_facade.jpg,LD_13_DESKER_Rd_A_16_facade.jpg,11,11,,,1.0,,practice,True
+practice_05,practice_medium,LD_23_Jalan Besar Rd_B_15_facade.jpg,KG_03_Arab St_A_52_facade.jpg,27,19,,,0.9921,,practice,True
+practice_06,practice_dissimilar,LD_12_DALHOUSIE LANE_B_04_facade.jpg,LD_39_Serangoon Rd_B_15_facade.jpg,27,12,,,0.9769,,practice,True
+practice_07,practice_similar,KG_27_North Bridge Rd_A_23_facade.jpg,CT_60_TRAS_B_St_06_facade.jpg,27,23,,,0.8989,,practice,True
+practice_08,practice_medium,CT_44_SMITH_St_04_facade.jpg,LD_23_Jalan Besar Rd_B_18_facade.jpg,12,27,,,0.9576,,practice,True
+practice_09,practice_dissimilar,CT_34_NEIL_A_Rd_03_facade.jpg,CT_18_DUXTON_A_Rd_07_facade.jpg,23,22,,,0.9896,,practice,True
+practice_10,practice_similar,CT_46_SOUTH_BRIDGE_Rd_B_46_facade.jpg,CT_46_SOUTH_BRIDGE_Rd_B_47_facade.jpg,28,28,,,0.9993,,practice,True
+practice_11,practice_medium,CT_01_AMOY_A_St_21_facade.jpg,CT_46_SOUTH_BRIDGE_Rd_B_42_facade.jpg,29,26,,,0.9752,,practice,True
+practice_12,practice_similar,CT_34_NEIL_A_Rd_03_facade.jpg,CT_17_CRAIG_Rd_B_09_facade.jpg,23,23,,,0.9963,,practice,True
+practice_13,practice_medium,CT_08_ANN_SIANG_Rd_B_08_facade.jpg,CT_59_TRAS_A_St_07_facade.jpg,12,12,,,0.9985,,practice,True
+practice_14,practice_dissimilar,CT_08_ANN_SIANG_Rd_B_08_facade.jpg,CT_41_SAGO_Rd_09_facade.jpg,12,22,,,0.7783,,practice,True
+practice_15,practice_similar,CT_34_NEIL_A_Rd_03_facade.jpg,CT_24_JIAK_CHUAN_Rd_05_facade.jpg,23,12,,,0.8769,,practice,True
+practice_16,practice_medium,LD_13_DESKER_Rd_A_03_facade.jpg,LD_14_DESKER_Rd_B_07_facade.jpg,18,18,,,0.9981,,practice,True
+practice_17,practice_dissimilar,CT_11_BUKIT_PASOH_A_Rd_03_facade.jpg,KG_24_Kandahar St_7_facade.jpg,12,16,,,0.8712,,practice,True
+practice_18,practice_similar,KG_13_Jalan Klapa_A_2_facade.jpg,KG_14_Jalan Klapa_B_4_facade.jpg,18,18,,,0.9994,,practice,True
+practice_19,practice_medium,KG_03_Arab St_A_24_facade.jpg,KG_03_Arab St_A_7_facade.jpg,-1,27,,,0.9992,,practice,True
+practice_20,practice_dissimilar,CT_64_UPPER_CROSS_St_13_facade.jpg,LD_22_Japan Besar Rd_A_07_facade.jpg,12,15,,,0.8489,,practice,True
+practice_21,practice_similar,CT_01_AMOY_A_St_14_facade.jpg,CT_41_SAGO_Rd_09_facade.jpg,29,22,,,0.884,,practice,True
+practice_22,practice_medium,BQ_05_LOK TELOK Rd_B_03_facade.jpg,CT_25_KEONG_SAIK_A_Rd_25_facade.jpg,22,8,,,0.9616,,practice,True
+hdbscan_best_VnSp_0374,VnSp,KG_13_Jalan Klapa_A_2_facade.jpg,CT_40_PECKSEAH_St_11_facade.jpg,18,5,23,23,0.9979,0.7715,100,False
+hdbscan_best_VnSp_0315,VnSp,CT_14_CLUB_B_St_28_facade.jpg,LD_44_UPPER_DICKSON_Rd_B_04_facade.jpg,23,27,23,23,0.9584,0.4935,50,False
+hdbscan_best_VnSp_0355,VnSp,LD_03_CAMPBELL_LANE_A_05_facade.jpg,L37_facade.jpg,27,19,2,2,0.9942,0.9296,50,False
+hdbscan_best_VnSn_0516,VnSn,LD_38_Serangoon Rd_A_09_facade.jpg,KG_29_Penang St_12_facade.jpg,28,19,1,5,0.9899,0.4267,100,False
+hdbscan_best_VpSp_0064,VpSp,KG_03_Arab St_A_37_facade.jpg,KG_11_Haji Lane_A_28_facade.jpg,2,2,2,2,1.0,0.9675,100,False
+hdbscan_best_VnSn_0469,VnSn,LD_15_DICKSON_Rd_A_08_facade.jpg,LD_43_UPPER_DICKSON_Rd_A_20_facade.jpg,11,6,6,23,0.9649,-0.1174,100,False
+hdbscan_best_VpSp_0131,VpSp,KG_09_Bussorsh St_A_14_facade.jpg,KG_04_Arab St_B_2_facade.jpg,10,10,23,23,1.0,0.6168,50,False
+hdbscan_best_VpSp_0036,VpSp,CT_40_PECKSEAH_St_05_facade.jpg,CT_40_PECKSEAH_St_10_facade.jpg,5,5,23,23,1.0,1.0,100,False
+hdbscan_best_VnSn_0591,VnSn,CT_43_SMITH_B_St_07_facade.jpg,CT_27_KEONG_SAIK_Rd_04_facade.jpg,13,12,19,13,0.9494,0.2002,50,False
+hdbscan_best_VpSn_0159,VpSn,CT_38_PAGODA_A_St_10_facade.jpg,KG_08_Beach Rd_37_facade.jpg,19,19,23,1,0.9985,-0.1541,100,False
+hdbscan_best_VnSn_0488,VnSn,LD_25_Kerbau Rd_B_14_facade.jpg,BQ_02_CIRCULAR Rd_B_36_facade.jpg,27,12,2,6,0.979,0.0716,100,False
+hdbscan_best_VnSp_0357,VnSp,CT_26_KEONG_SAIK_B_Rd_14_facade.jpg,KG_27_North Bridge Rd_A_36_facade.jpg,23,12,27,27,0.9449,-0.0033,50,False
+hdbscan_best_VpSp_0114,VpSp,CT_59_TRAS_A_St_12_facade.jpg,CT_28_KRETA_AYER_Rd_20_facade.jpg,14,14,27,27,0.9999,0.8309,100,False
+hdbscan_best_VpSp_0023,VpSp,KG_01_Aliwal St_A_6_facade.jpg,KG_01_Aliwal St_A_10_facade.jpg,10,10,14,14,1.0,1.0,100,False
+hdbscan_best_VpSp_0030,VpSp,LD_41_Syed Alwi Rd_B_07_facade.jpg,LD_40_Syed Alwi Rd_A_42_facade.jpg,12,12,1,1,0.9997,0.7663,100,False
+hdbscan_best_VpSn_0243,VpSn,CT_51_TELOK_AYER_B_St_22_facade.jpg,CT_58_TGPAGAR_B_Rd_43_facade.jpg,23,23,19,21,0.9999,0.415,100,False
+hdbscan_best_VnSp_0320,VnSp,KG_13_Jalan Klapa_A_7_facade.jpg,KG_05_Baghdad St_A_2_facade.jpg,29,30,2,2,0.9988,0.9938,50,False
+hdbscan_best_VpSp_0138,VpSp,CT_59_TRAS_A_St_13_facade.jpg,CT_28_KRETA_AYER_Rd_15_facade.jpg,14,14,27,27,1.0,0.8261,50,False
+hdbscan_best_VnSp_0361,VnSp,BQ_07_BOAT QUEY_13_facade.jpg,CT_51_TELOK_AYER_B_St_16_facade.jpg,12,29,22,22,0.9723,0.897,100,False
+hdbscan_best_VpSp_0072,VpSp,LD_39_Serangoon Rd_B_76_facade.jpg,CT_57_TGPAGAR_A_Rd_12_facade.jpg,26,26,2,2,0.9999,0.9108,50,False
+hdbscan_best_VnSp_0339,VnSp,LD_22_Japan Besar Rd_A_21_facade.jpg,LD_22_Japan Besar Rd_A_25_facade.jpg,2,28,6,6,0.972,0.639,100,False
+hdbscan_best_VpSn_0152,VpSn,KG_11_Haji Lane_A_19_facade.jpg,LD_16_ DICKSON_Rd_B_02_facade.jpg,2,2,2,6,1.0,0.2219,100,False
+hdbscan_best_VnSp_0367,VnSp,LD_09_CUFF_Rd_A_17_facade.jpg,LD_09_CUFF_Rd_A_11_facade.jpg,12,2,7,7,0.99,0.7189,100,False
+hdbscan_best_VnSp_0440,VnSp,LD_38_Serangoon Rd_A_01_facade.jpg,KG_07_Bali Lane_15_facade.jpg,28,30,1,1,0.987,0.939,100,False
+hdbscan_best_VpSn_0207,VpSn,BQ_07_BOAT QUEY_41_facade.jpg,LD_14_DESKER_Rd_B_22_facade.jpg,16,16,23,14,0.9996,0.2717,100,False
+hdbscan_best_VnSp_0311,VnSp,LD_37_ROWELL_Rd_B_33_facade.jpg,CT_23_GEMMILL_LANE_04_facade.jpg,19,24,6,6,0.9941,0.6523,100,False
+hdbscan_best_VnSn_0597,VnSn,LD_23_Jalan Besar Rd_B_17_facade.jpg,CT_58_TGPAGAR_B_Rd_34_facade.jpg,29,22,6,24,0.9301,-0.208,100,False
+hdbscan_best_VnSp_0354,VnSp,KG_03_Arab St_A_33_facade.jpg,KG_11_Haji Lane_A_33_facade.jpg,2,30,2,2,0.9394,0.6693,50,False
+hdbscan_best_VpSp_0073,VpSp,KG_03_Arab St_A_37_facade.jpg,KG_07_Bali Lane_2_facade.jpg,2,2,2,2,1.0,0.6105,50,False
+hdbscan_best_VpSp_0140,VpSp,BQ_06_NORTH CANAL Rd_02_facade.jpg,KG_10_Bussorsh St_B_28_facade.jpg,25,25,2,2,0.9997,0.9884,100,False
+hdbscan_best_VnSp_0420,VnSp,LD_38_Serangoon Rd_A_17_facade.jpg,KG_23_Jalan Sultan_31_facade.jpg,28,29,2,2,0.9939,0.7281,100,False
+hdbscan_best_VnSn_0500,VnSn,KG_27_North Bridge Rd_A_26_facade.jpg,BQ_04_LOK TELOK Rd_A_01_facade.jpg,27,25,5,2,0.9975,0.5678,100,False
+hdbscan_best_VpSn_0164,VpSn,CT_01_AMOY_A_St_24_facade.jpg,LD_13_DESKER_Rd_A_27_facade.jpg,26,26,6,12,0.9999,-0.0378,100,False
+hdbscan_best_VpSn_0175,VpSn,LD_28_MADRA_St_B_02_facade.jpg,KG_08_Beach Rd_39_facade.jpg,19,19,6,1,0.9999,0.3831,100,False
+hdbscan_best_VnSp_0326,VnSp,LD_22_Japan Besar Rd_A_13_facade.jpg,CT_02_AMOY_B_St_21_facade.jpg,28,29,18,18,0.9871,0.7631,50,False
+hdbscan_best_VnSp_0419,VnSp,LD_17_DUNLOP_St_A_04_facade.jpg,LD_38_Serangoon Rd_A_17_facade.jpg,30,28,2,2,0.9837,0.8949,100,False
+hdbscan_best_VnSn_0549,VnSn,CT_11_BUKIT_PASOH_A_Rd_06_facade.jpg,CT_35_NEIL_B_Rd_17_facade.jpg,15,29,25,23,0.9552,-0.1786,100,False
+hdbscan_best_VnSn_0526,VnSn,LD_45_UPPER_WELD_Rd_A_04_facade.jpg,LD_13_DESKER_Rd_A_15_facade.jpg,29,12,5,6,0.9856,0.0294,100,False
+hdbscan_best_VpSp_0063,VpSp,KG_10_Bussorsh St_B_18_facade.jpg,KG_11_Haji Lane_A_13_facade.jpg,30,30,2,2,0.9974,0.8533,100,False
+hdbscan_best_VpSn_0263,VpSn,CT_11_BUKIT_PASOH_A_Rd_06_facade.jpg,LD_22_Japan Besar Rd_A_08_facade.jpg,15,15,25,0,0.9999,0.3472,100,False
+hdbscan_best_VnSn_0539,VnSn,LD_45_UPPER_WELD_Rd_A_09_facade.jpg,KG_10_Bussorsh St_B_24_facade.jpg,16,30,16,6,0.9744,-0.3378,100,False
+hdbscan_best_VnSn_0589,VnSn,CT_27_KEONG_SAIK_Rd_02_facade.jpg,CT_60_TRAS_B_St_07_facade.jpg,7,23,10,21,0.9932,-0.0457,50,False
+hdbscan_best_VnSn_0455,VnSn,KG_23_Jalan Sultan_52_facade.jpg,CT_14_CLUB_B_St_29_facade.jpg,12,23,27,5,0.9458,-0.256,100,False
+hdbscan_best_VpSp_0013,VpSp,CT_40_PECKSEAH_St_14_facade.jpg,CT_40_PECKSEAH_St_08_facade.jpg,5,5,23,23,1.0,0.9565,100,False
+hdbscan_best_VpSp_0080,VpSp,KG_11_Haji Lane_A_11_facade.jpg,CT_57_TGPAGAR_A_Rd_29_facade.jpg,19,19,2,2,0.999,0.9137,100,False
+hdbscan_best_VpSp_0075,VpSp,LD_37_ROWELL_Rd_B_51_facade.jpg,LD_13_DESKER_Rd_A_16_facade.jpg,11,11,6,6,0.9999,0.7376,50,False
+hdbscan_best_VnSn_0583,VnSn,CT_41_SAGO_Rd_05_facade.jpg,LD_09_CUFF_Rd_A_10_facade.jpg,22,12,21,7,0.915,-0.3641,100,False
+manual_added_0002,VnSp,CT_01_AMOY_A_St_09_facade.jpg,CT_01_AMOY_A_St_10_facade.jpg,23,29,19,19,0.9924,0.9964,100,False
+hdbscan_best_VnSp_0417,VnSp,LD_17_DUNLOP_St_A_42_facade.jpg,KG_07_Bali Lane_3_facade.jpg,27,24,2,2,0.9956,0.9884,100,False
+hdbscan_best_VpSp_0119,VpSp,CT_14_CLUB_B_St_07_facade.jpg,LD_02_Buffalo Rd_11_facade.jpg,25,25,2,2,0.9998,0.8425,100,False
+hdbscan_best_VnSp_0352,VnSp,LD_14_DESKER_Rd_B_24_facade.jpg,LD_48_VEERASAMY_Rd_B_01_facade.jpg,16,12,23,23,0.9556,0.0705,50,False
+hdbscan_best_VnSn_0592,VnSn,LD_39_Serangoon Rd_B_61_facade.jpg,KG_08_Beach Rd_40_facade.jpg,29,27,5,1,0.9959,0.3712,100,False
+hdbscan_best_VnSn_0568,VnSn,BQ_04_LOK TELOK Rd_A_01_facade.jpg,CT_64_UPPER_CROSS_St_09_facade.jpg,25,23,2,23,0.9797,-0.531,100,False
+hdbscan_best_VnSp_0323,VnSp,CT_09_BOON_TAT_St_13_facade.jpg,L37_facade.jpg,30,19,2,2,0.9955,1.0,80,False
+hdbscan_best_VpSn_0204,VpSn,LD_14_DESKER_Rd_B_07_facade.jpg,KG_27_North Bridge Rd_A_5_facade.jpg,18,18,14,5,0.9997,-0.4812,80,False
+hdbscan_best_VpSp_0093,VpSp,CT_28_KRETA_AYER_Rd_04_facade.jpg,LD_17_DUNLOP_St_A_03_facade.jpg,19,19,5,5,0.9993,0.756,50,False
+hdbscan_best_VnSp_0426,VnSp,LD_04_CAMPBELL_LANE_B_12_facade.jpg,KG_24_Kandahar St_13_facade.jpg,18,30,20,20,0.9948,0.9597,100,False
+hdbscan_best_VpSn_0217,VpSn,LD_40_Syed Alwi Rd_A_09_facade.jpg,KG_03_Arab St_A_12_facade.jpg,8,8,6,23,0.9999,0.1379,100,False
+hdbscan_best_VpSn_0202,VpSn,CT_19_DUXTON_B_Rd_12_facade.jpg,CT_09_BOON_TAT_St_04_facade.jpg,30,30,2,5,0.9995,0.097,100,False
+hdbscan_best_VpSp_0074,VpSp,LD_44_UPPER_DICKSON_Rd_B_02_facade.jpg,KG_24_Kandahar St_1_facade.jpg,18,18,23,23,0.9998,0.9379,100,False
+hdbscan_best_VpSp_0045,VpSp,LD_18_DUNLOP_St_B_15_facade.jpg,LD_18_DUNLOP_St_B_12_facade.jpg,17,17,6,6,0.9999,0.8651,100,False
+hdbscan_best_VpSn_0184,VpSn,CT_64_UPPER_CROSS_St_20_facade.jpg,CT_32_MOSQUE_B_St_04_facade.jpg,21,21,1,13,1.0,-0.1733,100,False
+hdbscan_best_VnSn_0456,VnSn,KG_12_Haji Lane_B_18_facade.jpg,LD_13_DESKER_Rd_A_17_facade.jpg,24,19,1,5,0.9958,0.2817,100,False
+hdbscan_best_VnSn_0457,VnSn,KG_04_Arab St_B_38_facade.jpg,LD_14_DESKER_Rd_B_05_facade.jpg,12,16,13,14,0.9556,-0.1707,100,False
+hdbscan_best_VnSp_0358,VnSp,CT_60_TRAS_B_St_02_facade.jpg,LD_14_DESKER_Rd_B_25_facade.jpg,22,12,23,23,0.9353,0.5273,50,False
+manual_added_0004,VpSn,KG_09_Bussorsh St_A_21_facade.jpg,LD_31_NORRIS_Rd_A_12_facade.jpg,16,16,20,23,0.9994,0.4739,100,False
+hdbscan_best_VpSn_0187,VpSn,CT_01_AMOY_A_St_27_facade.jpg,LD_18_DUNLOP_St_B_39_facade.jpg,26,26,2,6,0.9999,0.5099,100,False
+hdbscan_best_VpSn_0163,VpSn,CT_10_BUKIT_PASOH_B_Rd_14_facade.jpg,LD_38_Serangoon Rd_A_24_facade.jpg,9,9,23,1,0.9999,0.1954,80,False
+hdbscan_best_VpSp_0067,VpSp,LD_05_Chandler Rd_04_facade.jpg,CT_53_TEMPLE_B_St_03_facade.jpg,20,20,6,6,0.9998,0.8347,100,False
+hdbscan_best_VpSn_0174,VpSn,LD_37_ROWELL_Rd_B_34_facade.jpg,LD_36_ROWELL_Rd_A_26_facade.jpg,11,11,6,8,0.9999,0.836,100,False
+hdbscan_best_VpSp_0124,VpSp,KG_27_North Bridge Rd_A_11_facade.jpg,CT_03_AMOY_St_01_facade.jpg,13,13,5,5,0.9999,1.0,100,False
+hdbscan_best_VpSn_0195,VpSn,CT_01_AMOY_A_St_24_facade.jpg,KG_28_North Bridge Rd_B_4_facade.jpg,26,26,6,2,0.9997,0.4286,100,False
